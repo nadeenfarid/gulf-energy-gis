@@ -1,0 +1,8 @@
+geopandas>=1.0
+pandas>=2.0
+pyogrio>=0.7
+pyproj>=3.6
+shapely>=2.0
+matplotlib>=3.8
+matplotlib-scalebar>=0.8
+folium>=0.15
