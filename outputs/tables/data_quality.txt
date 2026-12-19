@@ -1,0 +1,7 @@
+GCC plants in source file: 161
+duplicate plant IDs: 0
+plants without coordinates: 0
+plants with capacity <= 0 MW: 0
+plants without commissioning year: 33 (kept; year not used in maps)
+plants kept after cleaning: 161
+UAE plants outside emirate polygons, snapped to nearest emirate: 13
